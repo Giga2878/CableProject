@@ -1,4 +1,4 @@
-# Cable Check
+# Cable Simply
 
 Prototipo iniziale in italiano per il calcolo preliminare della sezione di un cavo.
 
